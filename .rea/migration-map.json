@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "origin": {
+    "repo": "themaxsandelin/todo",
+    "commit": "87d0205389edd6da8fdbf0732c6b0b589d0a57c2"
+  },
+  "files": [
+    {"origin": "index.html", "new": ["static/index.html"]},
+    {"origin": "resources/css/reset.min.css", "new": ["static/resources/css/reset.min.css"]},
+    {"origin": "resources/css/style.css", "new": ["static/resources/css/style.css"]},
+    {"origin": "resources/js/main.js", "new": ["static/resources/js/main.js", "src/model.rs", "src/db.rs", "src/domain.rs", "src/service.rs", "src/api.rs", "migrations/0001_storage.sql"]},
+    {"origin": "LICENSE.md", "new": ["LICENSE.md"]},
+    {"origin": ".editorconfig", "new": [".editorconfig"]},
+    {"origin": "README.md", "new": ["README.md"]}
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "version": 2,
+  "analysis_run": "df8c1eaa-62ed-48c0-8be0-81c08abbf075",
+  "features": [
+    {
+      "id": "QQQ-DEP-2:row-1",
+      "kind": "non-functional",
+      "area": "dependency",
+      "summary": "Roboto font (Google Fonts CSS API, weights 400, 500, 700) (version Unknown (URL https://fonts.googleapis.com/css?family=Roboto:400,500,700 pins no version), licence Unknown, eol Unknown)",
+      "pages": [
+        {
+          "page_id": 12543,
+          "item_id": "QQQ-DEP-2",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-DEP-2:row-2",
+      "kind": "non-functional",
+      "area": "dependency",
+      "summary": "CSS reset reset.min.css (vendored, minified) (version Unknown (no header or version in the file), licence Unknown, eol Unknown)",
+      "pages": [
+        {
+          "page_id": 12543,
+          "item_id": "QQQ-DEP-2",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-SCP-2",
+      "kind": "functional",
+      "area": "system component",
+      "summary": "Todo controller (resources/js/main.js)",
+      "pages": [
+        {
+          "page_id": 12544,
+          "item_id": "QQQ-SCP-2",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-SCP-3",
+      "kind": "functional",
+      "area": "system component",
+      "summary": "Page shell and styling (index.html, CSS)",
+      "pages": [
+        {
+          "page_id": 12545,
+          "item_id": "QQQ-SCP-3",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-IFC-2:C1",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "A click on `#add` calls `addItem(value)` only when the value of `#item` is truthy (non-empty string). (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-2:C2",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "A keydown on `#item` with `e.code` `Enter` or `NumpadEnter` and a non-empty value calls `addItem(value)`. (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-2:C3",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "`addItem` renders the item, clears `#item`, pushes the text to `data.todo` and saves the state. (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-2:C4",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "The complete button toggles an item between `data.todo` and `data.completed` and moves its `<li>` to the top of the other list. (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C4"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-2:C5",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "The remove button deletes the item from the array of its parent list (`todo` or `completed`) and from the DOM. (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C5"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-2:C6",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "Remove and complete find the item with `indexOf(item.innerText)`; a result of -1 is not checked before `splice`. (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C6"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-2:C7",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "Item text is placed in the DOM with `innerText`, so user-entered HTML is displayed as text. (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C7"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-2:C8",
+      "kind": "functional",
+      "area": "User interface events (todo actions)",
+      "summary": "At page load every stored item is rendered by `renderTodoList()`. (observed)",
+      "pages": [
+        {
+          "page_id": 12546,
+          "item_id": "QQQ-IFC-2",
+          "claim": "C8"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-3:C1",
+      "kind": "functional",
+      "area": "Browser localStorage (todoList key)",
+      "summary": "The state is read with `localStorage.getItem('todoList')` and parsed with `JSON.parse`; a missing value gives `{todo: [], completed: []}`. (observed)",
+      "pages": [
+        {
+          "page_id": 12547,
+          "item_id": "QQQ-IFC-3",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-3:C2",
+      "kind": "functional",
+      "area": "Browser localStorage (todoList key)",
+      "summary": "The state is written with `localStorage.setItem('todoList', JSON.stringify(data))`, replacing the whole value. (observed)",
+      "pages": [
+        {
+          "page_id": 12547,
+          "item_id": "QQQ-IFC-3",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-3:C3",
+      "kind": "functional",
+      "area": "Browser localStorage (todoList key)",
+      "summary": "`dataObjectUpdated()` is called after add, complete and remove. (observed)",
+      "pages": [
+        {
+          "page_id": 12547,
+          "item_id": "QQQ-IFC-3",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-IFC-3:C4",
+      "kind": "functional",
+      "area": "Browser localStorage (todoList key)",
+      "summary": "No `try`/`catch` surrounds the storage calls. (observed)",
+      "pages": [
+        {
+          "page_id": 12547,
+          "item_id": "QQQ-IFC-3",
+          "claim": "C4"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-2:C1",
+      "kind": "functional",
+      "area": "Todo list state (localStorage todoList)",
+      "summary": "The state is stored in `localStorage` under the key `todoList` as `JSON.stringify(data)`. (observed)",
+      "pages": [
+        {
+          "page_id": 12548,
+          "item_id": "QQQ-ENT-2",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-2:C2",
+      "kind": "functional",
+      "area": "Todo list state (localStorage todoList)",
+      "summary": "The state object has exactly two fields, `todo` and `completed`, each an array; when nothing is stored both start empty. (observed)",
+      "pages": [
+        {
+          "page_id": 12548,
+          "item_id": "QQQ-ENT-2",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-2:C3",
+      "kind": "functional",
+      "area": "Todo list state (localStorage todoList)",
+      "summary": "Array elements are the plain item text strings; there is no id, timestamp or other attribute. (observed)",
+      "pages": [
+        {
+          "page_id": 12548,
+          "item_id": "QQQ-ENT-2",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-2:C4",
+      "kind": "functional",
+      "area": "Todo list state (localStorage todoList)",
+      "summary": "New items are appended to `todo` with `push`; completing appends to `completed` with `push`, uncompleting appends back to `todo`. (observed)",
+      "pages": [
+        {
+          "page_id": 12548,
+          "item_id": "QQQ-ENT-2",
+          "claim": "C4"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-2:C5",
+      "kind": "functional",
+      "area": "Todo list state (localStorage todoList)",
+      "summary": "Removal uses `splice(indexOf(text), 1)` on the array of the item's list. (observed)",
+      "pages": [
+        {
+          "page_id": 12548,
+          "item_id": "QQQ-ENT-2",
+          "claim": "C5"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-3:C1",
+      "kind": "functional",
+      "area": "Todo item",
+      "summary": "An item is only its text string; the status is the array (`todo` or `completed`) it belongs to. (observed)",
+      "pages": [
+        {
+          "page_id": 12549,
+          "item_id": "QQQ-ENT-3",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-3:C2",
+      "kind": "functional",
+      "area": "Todo item",
+      "summary": "An item is accepted when its text is a non-empty string; the text is not trimmed. (observed)",
+      "pages": [
+        {
+          "page_id": 12549,
+          "item_id": "QQQ-ENT-3",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-3:C3",
+      "kind": "functional",
+      "area": "Todo item",
+      "summary": "In the DOM the item text is set with `item.innerText = text`. (observed)",
+      "pages": [
+        {
+          "page_id": 12549,
+          "item_id": "QQQ-ENT-3",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-ENT-3:C4",
+      "kind": "functional",
+      "area": "Todo item",
+      "summary": "Items are matched for remove and complete by text with `indexOf`, so duplicates resolve to the first equal entry. (observed)",
+      "pages": [
+        {
+          "page_id": 12549,
+          "item_id": "QQQ-ENT-3",
+          "claim": "C4"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BP-2",
+      "kind": "functional",
+      "area": "business process",
+      "summary": "Load todo list",
+      "pages": [
+        {
+          "page_id": 12550,
+          "item_id": "QQQ-BP-2",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-BP-3",
+      "kind": "functional",
+      "area": "business process",
+      "summary": "Add todo item",
+      "pages": [
+        {
+          "page_id": 12551,
+          "item_id": "QQQ-BP-3",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-BP-4",
+      "kind": "functional",
+      "area": "business process",
+      "summary": "Complete or reopen todo item",
+      "pages": [
+        {
+          "page_id": 12552,
+          "item_id": "QQQ-BP-4",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-BP-5",
+      "kind": "functional",
+      "area": "business process",
+      "summary": "Remove todo item",
+      "pages": [
+        {
+          "page_id": 12553,
+          "item_id": "QQQ-BP-5",
+          "claim": null
+        }
+      ],
+      "verification": "unknown"
+    },
+    {
+      "id": "QQQ-BR-2:C1",
+      "kind": "functional",
+      "area": "Item text must not be empty",
+      "summary": "The click handler on `#add` calls `addItem` only when `value` is truthy. (observed)",
+      "pages": [
+        {
+          "page_id": 12554,
+          "item_id": "QQQ-BR-2",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-2:C2",
+      "kind": "functional",
+      "area": "Item text must not be empty",
+      "summary": "The keydown handler on `#item` calls `addItem` only when `value` is truthy. (observed)",
+      "pages": [
+        {
+          "page_id": 12554,
+          "item_id": "QQQ-BR-2",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-2:C3",
+      "kind": "functional",
+      "area": "Item text must not be empty",
+      "summary": "The value is not trimmed or checked for duplicates before it is added. (observed)",
+      "pages": [
+        {
+          "page_id": 12554,
+          "item_id": "QQQ-BR-2",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-3:C1",
+      "kind": "functional",
+      "area": "Enter or NumpadEnter adds the item",
+      "summary": "`addItem` is called on keydown when `e.code === 'Enter' || e.code === 'NumpadEnter'` and the value is non-empty. (observed)",
+      "pages": [
+        {
+          "page_id": 12555,
+          "item_id": "QQQ-BR-3",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-4:C1",
+      "kind": "functional",
+      "area": "Newest item is shown at the top of its list",
+      "summary": "`addItemToDOM` inserts the new `<li>` before the first child of the list. (observed)",
+      "pages": [
+        {
+          "page_id": 12556,
+          "item_id": "QQQ-BR-4",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-4:C2",
+      "kind": "functional",
+      "area": "Newest item is shown at the top of its list",
+      "summary": "`completeItem` inserts the moved `<li>` before the first child of the target list. (observed)",
+      "pages": [
+        {
+          "page_id": 12556,
+          "item_id": "QQQ-BR-4",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-4:C3",
+      "kind": "functional",
+      "area": "Newest item is shown at the top of its list",
+      "summary": "`renderTodoList` renders array entries in array order, so the last entry ends up at the top. (observed)",
+      "pages": [
+        {
+          "page_id": 12556,
+          "item_id": "QQQ-BR-4",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-5:C1",
+      "kind": "functional",
+      "area": "Complete button toggles item status",
+      "summary": "Completing an item in `#todo` moves its text from `data.todo` to the end of `data.completed`. (observed)",
+      "pages": [
+        {
+          "page_id": 12557,
+          "item_id": "QQQ-BR-5",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-5:C2",
+      "kind": "functional",
+      "area": "Complete button toggles item status",
+      "summary": "Clicking the check button of an item in `#completed` moves its text back to the end of `data.todo`. (observed)",
+      "pages": [
+        {
+          "page_id": 12557,
+          "item_id": "QQQ-BR-5",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-5:C3",
+      "kind": "functional",
+      "area": "Complete button toggles item status",
+      "summary": "The `<li>` is moved to the top of the other list and the state is saved. (observed)",
+      "pages": [
+        {
+          "page_id": 12557,
+          "item_id": "QQQ-BR-5",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-6:C1",
+      "kind": "functional",
+      "area": "Items are identified by their text",
+      "summary": "`removeItem` and `completeItem` read the item text with `item.innerText`. (observed)",
+      "pages": [
+        {
+          "page_id": 12558,
+          "item_id": "QQQ-BR-6",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-6:C2",
+      "kind": "functional",
+      "area": "Items are identified by their text",
+      "summary": "They locate the entry with `indexOf(value)` and remove it with `splice(index, 1)` without checking for -1. (observed)",
+      "pages": [
+        {
+          "page_id": 12558,
+          "item_id": "QQQ-BR-6",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-6:C3",
+      "kind": "functional",
+      "area": "Items are identified by their text",
+      "summary": "Stored items carry no identifier other than their text. (observed)",
+      "pages": [
+        {
+          "page_id": 12558,
+          "item_id": "QQQ-BR-6",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-7:C1",
+      "kind": "functional",
+      "area": "State is saved after every change",
+      "summary": "`dataObjectUpdated()` writes `JSON.stringify(data)` to `localStorage` under `todoList`. (observed)",
+      "pages": [
+        {
+          "page_id": 12559,
+          "item_id": "QQQ-BR-7",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-7:C2",
+      "kind": "functional",
+      "area": "State is saved after every change",
+      "summary": "`addItem`, `removeItem` and `completeItem` each call `dataObjectUpdated()`. (observed)",
+      "pages": [
+        {
+          "page_id": 12559,
+          "item_id": "QQQ-BR-7",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-8:C1",
+      "kind": "functional",
+      "area": "Item text is displayed as plain text",
+      "summary": "Item text is assigned to the `<li>` with `innerText`. (observed)",
+      "pages": [
+        {
+          "page_id": 12560,
+          "item_id": "QQQ-BR-8",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-8:C2",
+      "kind": "functional",
+      "area": "Item text is displayed as plain text",
+      "summary": "`innerHTML` is used only for the constant SVG icon strings. (observed)",
+      "pages": [
+        {
+          "page_id": 12560,
+          "item_id": "QQQ-BR-8",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-8:C3",
+      "kind": "functional",
+      "area": "Item text is displayed as plain text",
+      "summary": "The page is served as UTF-8 (`charset=UTF-8` meta) and the stylesheet declares `@charset \"UTF-8\"`. (observed)",
+      "pages": [
+        {
+          "page_id": 12560,
+          "item_id": "QQQ-BR-8",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-8:C4",
+      "kind": "functional",
+      "area": "Item text is displayed as plain text",
+      "summary": "Long text wraps with `word-break: break-word`. (observed)",
+      "pages": [
+        {
+          "page_id": 12560,
+          "item_id": "QQQ-BR-8",
+          "claim": "C4"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-9:C1",
+      "kind": "functional",
+      "area": "Empty lists show a hint message",
+      "summary": "An empty `#todo` shows \"You have nothing to-do!\" via `:empty:after`. (observed)",
+      "pages": [
+        {
+          "page_id": 12561,
+          "item_id": "QQQ-BR-9",
+          "claim": "C1"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-9:C2",
+      "kind": "functional",
+      "area": "Empty lists show a hint message",
+      "summary": "An empty `#completed` shows \"You have yet to complete any tasks.\" via `:empty:after`. (observed)",
+      "pages": [
+        {
+          "page_id": 12561,
+          "item_id": "QQQ-BR-9",
+          "claim": "C2"
+        }
+      ],
+      "verification": "pass"
+    },
+    {
+      "id": "QQQ-BR-9:C3",
+      "kind": "functional",
+      "area": "Empty lists show a hint message",
+      "summary": "Both lists are declared without children in `index.html`. (observed)",
+      "pages": [
+        {
+          "page_id": 12561,
+          "item_id": "QQQ-BR-9",
+          "claim": "C3"
+        }
+      ],
+      "verification": "pass"
+    }
+  ],
+  "excluded": []
+}
